@@ -1,7 +1,7 @@
-CHANGE HAPPENS.
-A Pocket Change Translator
+# CHANGE HAPPENS.
+### A Pocket Change Translator
 
-IT 3883 – Advanced Application Development | Final Exam
+**IT 3883 – Advanced Application Development | Final Exam**
 
 Samantha Varela
 
